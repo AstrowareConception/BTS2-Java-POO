@@ -2,44 +2,33 @@
 
 ## Avant le code
 
-1. Reformuler le résultat attendu en une phrase.
-2. Identifier entrées, sorties, règles et cas d’échec.
-3. Écrire un exemple nominal et deux cas limites.
-4. Découper le travail en transformations observables.
-5. Choisir le plus petit test qui prouvera la première étape.
+Reformuler le besoin, préciser entrées, sorties, règles, cas nominal et deux cas limites. Choisir la méthode à écrire et la preuve qui établira son résultat.
 
-## Boucle de travail
-
-```text
-comprendre → prédire → coder peu → exécuter → observer → corriger → commit
+```mermaid
+flowchart LR
+    A["Comprendre"] --> B["Prédire"]
+    B --> C["Coder peu"]
+    C --> D["Exécuter"]
+    D --> E["Observer"]
+    E --> F["Corriger"]
+    F --> D
+    E --> G["Test + commit"]
 ```
 
-Une modification massive suivie de vingt erreurs est beaucoup plus difficile à diagnostiquer que dix modifications minuscules validées une à une.
+Dans JavaLab, écrire un utilitaire indépendant, le tester puis l'appeler depuis un autre programme. Dans BookTrack, garder le modèle indépendant de l'interface et du stockage. Une signature partagée et un contrat explicite sont plus utiles qu'un copier-coller de code.
 
-## Lire une erreur Java
+## Erreurs et tests
 
-- Identifier le type : compilation, exception ou résultat faux.
-- Pour une erreur de compilation, commencer par la première ligne signalée.
-- Pour une exception, lire son type, son message et la première ligne de votre propre code dans la pile.
-- Reproduire avec les données les plus petites possibles.
-- Ne modifier qu’une hypothèse à la fois.
+- Identifier compilation, exception d'exécution ou résultat faux.
+- Lire la première cause et la première ligne de votre code ; reproduire avec le plus petit jeu d'essai.
+- Débogueur : breakpoint, variables, Step Over, branches réelles ; une hypothèse à la fois.
+- Support 01 : harnais Java standard et cas manuels ; les TODO provoquent volontairement des échecs.
+- À partir du support 02 : JUnit, Arrange–Act–Assert, tests indépendants, nominal et cas limite. Le test doit échouer si la règle est violée. Ne pas supprimer l'assertion.
+- Supports 03–05 : recette UI et stockage en plus du test automatique ; un build vert ne prouve pas une interface ou un package.
+- Support 06 : distinguer statut HTTP, erreur réseau, résultat de base et accès aux fichiers.
 
-## Utiliser le débogueur
+## Réemploi et Git
 
-1. Placer le point d’arrêt juste avant que l’état devienne incohérent.
-2. Observer les valeurs, pas seulement la ligne courante.
-3. Avancer instruction par instruction.
-4. Vérifier les branches réellement empruntées.
-5. Après correction, écrire un test de non-régression.
+Conserver le projet et les jalons. Un commit exprime une intention ; le tag identifie un état vérifié, pas une promesse. Créer une branche locale pour un incident ou une évolution, puis vérifier avant de fusionner. Ne pas publier de secrets, solutions intégrales dans le dépôt de cours ou bases utilisateur.
 
-## Tests : discipline minimale
-
-- Un nom de test décrit le comportement et la situation.
-- Arrange : préparer.
-- Act : exécuter une seule action principale.
-- Assert : observer le résultat public.
-- Un test ne dépend ni de l’heure réelle, ni de l’ordre d’un autre test, ni d’une base partagée.
-
-## Demander de l’aide efficacement
-
-Fournir : objectif, code minimal, commande exécutée, erreur complète, hypothèse déjà testée. « Ça ne marche pas » n’est pas un diagnostic.
+[Journal](JOURNAL_DE_BORD.md) · [Recette BookTrack](../parcours/RECETTE_BOOKTRACK.md) · [Retour](../README.md)

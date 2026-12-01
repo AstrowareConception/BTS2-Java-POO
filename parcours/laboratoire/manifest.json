@@ -7,7 +7,7 @@
       "3",
       "1"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20int%20livres%3D7%2C%20capacite%3D2%3B%0A%20%20%20%20%20%20%20%20System.out.println(livres%2Fcapacite)%3B%0A%20%20%20%20%20%20%20%20System.out.println(livres%25capacite)%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20int%20livres%3D7%2C%20capacite%3D2%3B%0A%20%20%20%20%20%20%20%20System.out.println%28livres%2Fcapacite%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28livres%25capacite%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "02-boucle",
@@ -18,7 +18,7 @@
       "3",
       "6"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20int%20total%3D0%3B%0A%20%20%20%20%20%20%20%20for(int%20i%3D1%3Bi%3C%3D3%3Bi%2B%2B)%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20total%2B%3Di%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println(total)%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20int%20total%3D0%3B%0A%20%20%20%20%20%20%20%20for%28int%20i%3D1%3Bi%3C%3D3%3Bi%2B%2B%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20total%2B%3Di%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println%28total%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "03-texte",
@@ -28,7 +28,7 @@
       "DUNE",
       "dune"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20String%20titre%3D%22DUNE%22%3B%0A%20%20%20%20%20%20%20%20titre.toLowerCase(java.util.Locale.ROOT)%3B%0A%20%20%20%20%20%20%20%20System.out.println(titre)%3B%0A%20%20%20%20%20%20%20%20System.out.println(titre.toLowerCase(java.util.Locale.ROOT))%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20String%20titre%3D%22DUNE%22%3B%0A%20%20%20%20%20%20%20%20titre.toLowerCase%28java.util.Locale.ROOT%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28titre%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28titre.toLowerCase%28java.util.Locale.ROOT%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "04-reference",
@@ -40,7 +40,7 @@
       "true",
       "false"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=class%20Livre%20%7B%0A%20%20%20%20boolean%20lu%3B%0A%7D%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20Livre%20a%3Dnew%20Livre()%2C%20b%3Dnew%20Livre()%2C%20c%3Da%3B%0A%20%20%20%20%20%20%20%20c.lu%3Dtrue%3B%0A%20%20%20%20%20%20%20%20System.out.println(a.lu)%3B%0A%20%20%20%20%20%20%20%20System.out.println(b.lu)%3B%0A%20%20%20%20%20%20%20%20System.out.println(a%3D%3Dc)%3B%0A%20%20%20%20%20%20%20%20System.out.println(a%3D%3Db)%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=class%20Livre%20%7B%0A%20%20%20%20boolean%20lu%3B%0A%7D%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Livre%20a%3Dnew%20Livre%28%29%2C%20b%3Dnew%20Livre%28%29%2C%20c%3Da%3B%0A%20%20%20%20%20%20%20%20c.lu%3Dtrue%3B%0A%20%20%20%20%20%20%20%20System.out.println%28a.lu%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28b.lu%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28a%3D%3Dc%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28a%3D%3Db%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "05-liste",
@@ -50,7 +50,7 @@
       "true",
       "1"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=import%20java.util.ArrayList%3B%0Aimport%20java.util.List%3B%0Aclass%20Livre%20%7B%20boolean%20lu%3B%20%7D%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20Livre%20livre%3Dnew%20Livre()%3B%0A%20%20%20%20%20%20%20%20List%3CLivre%3E%20origine%3Dnew%20ArrayList%3C%3E()%3B%0A%20%20%20%20%20%20%20%20origine.add(livre)%3B%0A%20%20%20%20%20%20%20%20List%3CLivre%3E%20vue%3DList.copyOf(origine)%3B%0A%20%20%20%20%20%20%20%20vue.get(0).lu%3Dtrue%3B%0A%20%20%20%20%20%20%20%20System.out.println(origine.get(0).lu)%3B%0A%20%20%20%20%20%20%20%20origine.clear()%3B%0A%20%20%20%20%20%20%20%20System.out.println(vue.size())%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=import%20java.util.ArrayList%3B%0Aimport%20java.util.List%3B%0Aclass%20Livre%20%7B%20boolean%20lu%3B%20%7D%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Livre%20livre%3Dnew%20Livre%28%29%3B%0A%20%20%20%20%20%20%20%20List%3CLivre%3E%20origine%3Dnew%20ArrayList%3C%3E%28%29%3B%0A%20%20%20%20%20%20%20%20origine.add%28livre%29%3B%0A%20%20%20%20%20%20%20%20List%3CLivre%3E%20vue%3DList.copyOf%28origine%29%3B%0A%20%20%20%20%20%20%20%20vue.get%280%29.lu%3Dtrue%3B%0A%20%20%20%20%20%20%20%20System.out.println%28origine.get%280%29.lu%29%3B%0A%20%20%20%20%20%20%20%20origine.clear%28%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28vue.size%28%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "06-indice",
@@ -60,7 +60,7 @@
       "Dune",
       "Solaris"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=import%20java.util.ArrayList%3B%0Aimport%20java.util.List%3B%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20List%3CString%3E%20titres%3Dnew%20ArrayList%3C%3E()%3B%0A%20%20%20%20%20%20%20%20titres.add(%22Dune%22)%3B%0A%20%20%20%20%20%20%20%20titres.add(%22Solaris%22)%3B%0A%20%20%20%20%20%20%20%20titres.add(%22Dune%22)%3B%0A%20%20%20%20%20%20%20%20int%20numero%3D2%3B%0A%20%20%20%20%20%20%20%20System.out.println(titres.get(numero))%3B%0A%20%20%20%20%20%20%20%20System.out.println(titres.get(numero-1))%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=import%20java.util.ArrayList%3B%0Aimport%20java.util.List%3B%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20List%3CString%3E%20titres%3Dnew%20ArrayList%3C%3E%28%29%3B%0A%20%20%20%20%20%20%20%20titres.add%28%22Dune%22%29%3B%0A%20%20%20%20%20%20%20%20titres.add%28%22Solaris%22%29%3B%0A%20%20%20%20%20%20%20%20titres.add%28%22Dune%22%29%3B%0A%20%20%20%20%20%20%20%20int%20numero%3D2%3B%0A%20%20%20%20%20%20%20%20System.out.println%28titres.get%28numero%29%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28titres.get%28numero-1%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "07-polymorphisme",
@@ -70,7 +70,7 @@
       "Passer",
       "Arrêt"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=interface%20Signal%20%7B%20String%20message()%3B%20%7D%0Aclass%20Vert%20implements%20Signal%20%7B%20public%20String%20message()%7B%20return%20%22Passer%22%3B%20%7D%20%7D%0Aclass%20Rouge%20implements%20Signal%20%7B%20public%20String%20message()%7B%20return%20%22Arr%C3%AAt%22%3B%20%7D%20%7D%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20Signal%5B%5D%20signaux%3D%7Bnew%20Vert()%2Cnew%20Rouge()%7D%3B%0A%20%20%20%20%20%20%20%20for(Signal%20s%3Asignaux)%20System.out.println(s.message())%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=interface%20Signal%20%7B%20String%20message%28%29%3B%20%7D%0Aclass%20Vert%20implements%20Signal%20%7B%20public%20String%20message%28%29%7B%20return%20%22Passer%22%3B%20%7D%20%7D%0Aclass%20Rouge%20implements%20Signal%20%7B%20public%20String%20message%28%29%7B%20return%20%22Arr%C3%AAt%22%3B%20%7D%20%7D%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Signal%5B%5D%20signaux%3D%7Bnew%20Vert%28%29%2Cnew%20Rouge%28%29%7D%3B%0A%20%20%20%20%20%20%20%20for%28Signal%20s%3Asignaux%29%20System.out.println%28s.message%28%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "08-exception",
@@ -80,7 +80,7 @@
       "Saisie invalide",
       "Menu disponible"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20try%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20int%20n%3DInteger.parseInt(%22abc%22)%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println(n)%3B%0A%20%20%20%20%20%20%20%20%7D%20catch(NumberFormatException%20e)%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println(%22Saisie%20invalide%22)%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20System.out.println(%22Menu%20disponible%22)%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20try%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20int%20n%3DInteger.parseInt%28%22abc%22%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println%28n%29%3B%0A%20%20%20%20%20%20%20%20%7D%20catch%28NumberFormatException%20e%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println%28%22Saisie%20invalide%22%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20System.out.println%28%22Menu%20disponible%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "09-callback",
@@ -90,7 +90,7 @@
       "Enregistré",
       "Action exécutée"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20Runnable%20clic%3D()-%3ESystem.out.println(%22Action%20ex%C3%A9cut%C3%A9e%22)%3B%0A%20%20%20%20%20%20%20%20System.out.println(%22Enregistr%C3%A9%22)%3B%0A%20%20%20%20%20%20%20%20clic.run()%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Runnable%20clic%3D%28%29-%3ESystem.out.println%28%22Action%20ex%C3%A9cut%C3%A9e%22%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Enregistr%C3%A9%22%29%3B%0A%20%20%20%20%20%20%20%20clic.run%28%29%3B%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   },
   {
     "id": "10-statut",
@@ -99,6 +99,6 @@
     "expected": [
       "Ne pas interpréter comme un succès : 403"
     ],
-    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main(String%5B%5D%20args)%20%7B%0A%20%20%20%20%20%20%20%20int%20statut%3D403%3B%0A%20%20%20%20%20%20%20%20if(statut%3E%3D200%20%26%26%20statut%3C300)%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println(%22Lire%20le%20contenu%22)%3B%0A%20%20%20%20%20%20%20%20%7D%20else%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println(%22Ne%20pas%20interpr%C3%A9ter%20comme%20un%20succ%C3%A8s%20%3A%20%22%2Bstatut)%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
+    "url": "https://pythontutor.com/visualize.html?via=ai#code=public%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20int%20statut%3D403%3B%0A%20%20%20%20%20%20%20%20if%28statut%3E%3D200%20%26%26%20statut%3C300%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println%28%22Lire%20le%20contenu%22%29%3B%0A%20%20%20%20%20%20%20%20%7D%20else%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println%28%22Ne%20pas%20interpr%C3%A9ter%20comme%20un%20succ%C3%A8s%20%3A%20%22%2Bstatut%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%7D%0A&mode=display&py=java25"
   }
 ]

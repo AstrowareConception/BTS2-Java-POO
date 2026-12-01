@@ -30,7 +30,7 @@ Le laboratoire d'une exposition informatique a reçu six fragments défectueux. 
 
 **Preuve :** six lignes « prédiction / symptôme réel / cause / correction », avec une capture du débogueur.  
 **Défi + :** échangez une septième erreur mystère.  
-**Checkpoint :** je sais distinguer compilation, exception d'exécution et résultat faux.
+**Checkpoint :** je sais distinguer compilation, exception d'exécution et résultat faux. Les fragments sont regroupés dans la [fiche d'incidents](INCIDENTS.md).
 
 ## Atelier 2 — Billetterie Lumière et rayon impossible (90 min)
 
@@ -76,7 +76,7 @@ Dans le starter, complétez progressivement MathUtils, TexteUtils, TableauUtils 
 - Créez une lecture robuste d'entier borné et de texte non blanc. Utilisez nextLine, hasNextLine et la conversion ; en fin de flux, retournez null plutôt que boucler indéfiniment.
 - Exécutez les groupes de vérifications fournis : math, texte, tableau, console. Ajoutez vos propres cas limites.
 
-**Preuve :** quatre classes, rapport de vérification et un petit menu JavaLab qui appelle les méthodes.  
+**Preuve :** quatre classes, rapport de vérification et un petit menu JavaLab qui appelle les méthodes. Si vous avez besoin de plus de temps, privilégiez les méthodes réutilisées dans BookTrack (rayons, estimation, formatage, recherche et saisie) ; terminez les curiosités ensuite.  
 **Défis + :** palindrome avec ponctuation/diacritiques, dichotomie sur tableau déjà trié (indice d'une occurrence ou -1), nombres d'Armstrong (153), récursivité (factorielle et Fibonacci sur petites bornes, cas de base explicite), labyrinthe sur grille avec visites mémorisées. Ces défis sont hors socle ; voir [anciens ateliers 01-04 et 01-06](../../exercices/serie-01-fondamentaux/README.md).  
 **Checkpoint :** deux programmes différents appellent une même méthode au lieu de la recopier.
 
@@ -101,9 +101,9 @@ Vos tableaux parallèles de titres, auteurs et pages ne possèdent plus la même
 **Cours : chap. 7–8, diapos 111–141, notamment cahier des charges 133.**  
 **Objectif :** assembler les objets et réutiliser JavaLab.
 
-Créez Bibliotheque dans booktrack.service et Main dans booktrack.ui. La collection interne est privée et finale, de type List<Livre> avec ArrayList. Ajoutez des livres valides, refusez null. Le menu est identique au cours : 1 Ajouter (titre, auteur, pages), 2 Lister (numéros de 1 à n, état), 3 Marquer comme lu (numéro), 0 Quitter. Deux titres identiques sont autorisés. Un numéro affiché est une position, pas un identifiant persistant.
+Créez Bibliotheque dans booktrack.service et Main dans booktrack.ui. La collection interne est privée et finale, de type List<Livre> avec ArrayList. Ajoutez des livres valides, refusez null. Le menu reprend le cours : 1 Ajouter (titre, auteur, pages de 1 à 100 000 dans la console), 2 Lister (numéros de 1 à n, état), 3 Marquer comme lu (numéro), 0 Quitter. Deux titres identiques sont autorisés. Un numéro affiché est une position, pas un identifiant persistant.
 
-- Réutilisez ConsoleUtils pour la saisie et MathUtils pour l'estimation de lecture ; TexteUtils pour une recherche bonus et TableauUtils pour des statistiques de pages. Aucun copier-coller des algorithmes JavaLab.
+- Réutilisez ConsoleUtils pour la saisie et MathUtils pour l'estimation de lecture à une vitesse de 60 pages/h (ou afficher « estimation non disponible » si les pages sortent du contrat de JavaLab) ; TexteUtils pour une recherche bonus et TableauUtils pour des statistiques de pages. Aucun copier-coller des algorithmes JavaLab.
 - Bibliotheque expose au minimum ajouter, une consultation permettant l'affichage sans mutation de la structure interne et marquerCommeLu(int numero) → boolean. Refusez les numéros hors bornes sans exception de parcours. Quittez proprement si le flux d'entrée se ferme.
 - Exécutez la recette V1 : base vide, création, deux titres identiques, choix du second, choix 0 et hors bornes, pages invalides, saisie non numérique, EOF. Les cas 0/hors bornes concernent la sélection, pas le menu Quitter.
 - Faites relire le programme par un binôme. Corrigez un défaut avec le débogueur.
