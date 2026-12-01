@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="booktrack.ui.BibliothequeController">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+    <top>
+        <VBox spacing="8">
+            <Label text="BookTrack — ma bibliothèque" styleClass="titre"/>
+            <Label text="Rechercher un livre"/>
+            <TextField fx:id="rechercheField" promptText="Titre"/>
+        </VBox>
+    </top>
+    <left>
+        <ListView fx:id="listeLivres" prefWidth="300">
+            <placeholder><Label text="Aucun livre pour le moment"/></placeholder>
+        </ListView>
+    </left>
+    <center>
+        <VBox spacing="10">
+            <padding><Insets top="12" right="8" bottom="12" left="16"/></padding>
+            <Label text="Titre"/>
+            <TextField fx:id="titreField"/>
+            <Label text="Auteur"/>
+            <TextField fx:id="auteurField"/>
+            <CheckBox fx:id="luCheckBox" text="Déjà lu"/>
+            <HBox spacing="8">
+                <Button text="Ajouter" onAction="#ajouterLivre"/>
+                <Button fx:id="modifierButton" text="Modifier" onAction="#modifierLivre"/>
+                <Button fx:id="supprimerButton" text="Supprimer" onAction="#supprimerLivre"/>
+            </HBox>
+        </VBox>
+    </center>
+    <bottom>
+        <Label fx:id="statutLabel" text="Maquette de départ — comportements à compléter" wrapText="true"/>
+    </bottom>
+</BorderPane>

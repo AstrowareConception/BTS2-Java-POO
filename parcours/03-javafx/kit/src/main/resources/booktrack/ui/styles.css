@@ -1,0 +1,5 @@
+.root { -fx-font-size: 14px; -fx-font-family: "Arial"; }
+.titre { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1d3157; }
+.button { -fx-cursor: hand; }
+.erreur { -fx-text-fill: #b42318; }
+.succes { -fx-text-fill: #15713a; }
