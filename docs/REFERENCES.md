@@ -2,21 +2,21 @@
 
 ## Cadre institutionnel
 
-- [France Compétences — RNCP40792, BTS Services informatiques aux organisations](https://www.francecompetences.fr/recherche/rncp/40792/)
-- Annexes officielles E5 BTS SIO 2024 utilisées pour le cadrage pédagogique du dépôt.
+- [France Compétences — RNCP40792](https://www.francecompetences.fr/recherche/rncp/40792/)
+- Annexes officielles BTS SIO fournies par le formateur ; vérifier les modalités applicables à la session.
 
-Les modalités académiques peuvent évoluer. L’équipe pédagogique doit toujours vérifier les textes applicables à la session concernée.
+## Documentation primaire
 
-## Documentation technique primaire
-
-- [Dev.java — apprendre Java](https://dev.java/learn/)
-- [OpenJDK 21](https://openjdk.org/projects/jdk/21/)
-- [OpenJFX](https://openjfx.io/)
-- [Apache Maven](https://maven.apache.org/guides/)
-- [JUnit](https://junit.org/)
-- [Spring Boot](https://spring.io/projects/spring-boot)
-- [Documentation SQLite](https://www.sqlite.org/docs.html)
-- [Pilote Xerial SQLite JDBC](https://github.com/xerial/sqlite-jdbc)
+- [Dev.java](https://dev.java/learn/), [JDK 27](https://jdk.java.net/27/), [JDK 25](https://openjdk.org/projects/jdk/25/)
+- [Python Tutor Java](https://pythontutor.com/java.html) (exemples standard, pas d'exécution de projets graphiques)
+- [OpenJFX](https://openjfx.io/openjfx-docs/), [Scene Builder](https://gluonhq.com/products/scene-builder/)
+- [Maven](https://maven.apache.org/guides/), [JUnit](https://junit.org/), [jpackage](https://docs.oracle.com/en/java/javase/27/jpackage/)
+- [SQLite](https://www.sqlite.org/docs.html), [Xerial SQLite JDBC](https://github.com/xerial/sqlite-jdbc)
+- [Spring Boot](https://docs.spring.io/spring-boot/), [Spring Data JPA](https://docs.spring.io/spring-data/jpa/reference/), [Spring Security](https://docs.spring.io/spring-security/reference/)
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
 
-Ces sources servent à vérifier les contrats et versions. Un billet de blog peut aider à comprendre, mais ne remplace pas la documentation officielle pour trancher une question technique.
+## Projet
+
+[Starter et documentation du projet intensif 2027](https://github.com/AstrowareConception/BTS-SIO-Java-Projet-2027). Les versions épinglées du starter priment sur les versions générales des cours lorsqu'on travaille sur ce projet.
+
+Ces références permettent de vérifier les API, versions et contrats ; ne mémorisez pas des numéros de versions sans vérifier le POM.

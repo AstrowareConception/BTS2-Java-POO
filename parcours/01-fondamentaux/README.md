@@ -13,7 +13,7 @@ flowchart LR
     D --> E["Cours 02 : fiabilité et tests"]
 ```
 
-[Contrats JavaLab et jeux d'essai](CONTRATS_JAVALAB.md) · [Dossier de départ](starter/) · [Fiche de recette V1](../RECETTE_BOOKTRACK.md)
+[Contrats JavaLab et jeux d'essai](CONTRATS_JAVALAB.md) · [12 défis facultatifs](DEFIS.md) · [Expériences interactives](../laboratoire/README.md) · [Dossier de départ](starter/) · [Fiche de recette V1](../RECETTE_BOOKTRACK.md)
 
 > Ne lisez pas le squelette comme un corrigé. Les méthodes marquées TODO sont à écrire. Avant le chapitre 4, travaillez dans de petits main indépendants, puis extrayez les méthodes. Les interfaces, JUnit, JavaFX et SQL ne sont pas requis ici.
 

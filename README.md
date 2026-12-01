@@ -1,98 +1,68 @@
-# BTS SIO SLAM 2 — Java, POO et applications métiers
+# BTS SIO SLAM 2 — Java : du premier algorithme au logiciel livré
 
-Ce dépôt accompagne les cinq supports du cours Java de BTS SIO SLAM. Il propose **30 ateliers**, soit environ **64 heures de pratique**, depuis les premiers programmes jusqu’à une application JavaFX connectée à une API Spring Boot.
+**Édition 2026/2027 — exercices alignés sur les six supports interactifs Java (01 V3, 02 à 06 V2).**
 
-Le fil rouge est **CinéDesk**, un outil de gestion de catalogue cinématographique. Il évolue volontairement par étapes : console, modèle objet, noyau testé, application desktop, puis architecture distribuée.
+Bienvenue dans un parcours de **36 ateliers progressifs (64 h indicatives)**, avec des défis facultatifs, des expériences à prédire, des tests publics, des schémas et des incidents à résoudre. Vous construisez votre propre projet : chaque étape conserve le travail de la précédente.
 
-## Parcours
+## Votre mission
 
-| Série | Thème | Durée | Production principale |
+```mermaid
+flowchart LR
+    A["01 · JavaLab + BookTrack V1<br/>Console"] --> B["02 · BookTrack V2<br/>POO + JUnit"]
+    B --> C["03 · BookTrack V3<br/>JavaFX + FXML"]
+    C --> D["04 · BookTrack V4<br/>SQLite + JDBC"]
+    D --> E["05 · BookTrack V5<br/>Livraison"]
+    E --> F["06 · Starter 2027<br/>Spring Boot + REST + JPA"]
+```
+
+JavaLab est votre boîte à outils de méthodes Java réutilisables. BookTrack est votre bibliothèque personnelle : un vrai produit qui évolue du menu console jusqu'à une application graphique, persistante et distribuable. Le cours 06 transfère ces acquis vers le véritable starter du projet intensif de février 2027 ; ce n'est pas une migration directe de BookTrack.
+
+## Choisir le support que vous suivez
+
+| Support | Exercices | Durée indicative | Jalon |
 |---|---|---:|---|
-| 01 | Fondamentaux et algorithmique | 12 h | Catalogue console |
-| 02 | POO et UML | 13 h | Modèle métier CinéDesk |
-| 03 | Collections, exceptions, tests et qualité | 12 h | Noyau applicatif testé |
-| 04 | JavaFX, JDBC et SQLite | 13 h | Application desktop |
-| 05 | REST, Spring Boot, sécurité et E5 | 14 h | Application distribuée |
-|  | **Total indicatif** | **64 h** |  |
+| 01 — Bases et premiers objets | [JavaLab et BookTrack V1](parcours/01-fondamentaux/README.md) | 12 h | Boîte à outils et menu console |
+| 02 — POO, collections, tests | [BookTrack V2](parcours/02-poo-collections-tests/README.md) | 13 h | Modèle fiable et tests |
+| 03 — JavaFX | [BookTrack V3](parcours/03-javafx/README.md) | 10 h | Fenêtre graphique |
+| 04 — JDBC et SQLite | [BookTrack V4](parcours/04-jdbc-sqlite/README.md) | 12 h | Données persistantes |
+| 05 — Maven, livraison | [BookTrack V5](parcours/05-livraison/README.md) | 8 h | Application livrable |
+| 06 — Spring Boot, REST, JPA | [Passerelle projet 2027](parcours/06-spring-rest-jpa/README.md) | 9 h | Tranche client-serveur démontrée |
+| | **Total indicatif** | **64 h** | |
 
-Chaque série mélange :
+[Défis et curiosités algorithmiques](parcours/01-fondamentaux/DEFIS.md) · [Laboratoire interactif](parcours/laboratoire/README.md) · [Contrat commun BookTrack](parcours/CONTRAT_BOOKTRACK.md) · [Recette cumulative](parcours/RECETTE_BOOKTRACK.md)
 
-- exercices guidés ;
-- programmes à écrire sans squelette ;
-- code défectueux à diagnostiquer ;
-- tests à activer et compléter ;
-- modélisation UML ou relationnelle ;
-- refactorisations ;
-- défis algorithmiques ;
-- jalon du projet fil rouge.
+Les défis + sont des approfondissements facultatifs, à choisir selon votre rythme. Les notions au-delà du cours (récursivité, streams, CSV avancé, stratégies complexes…) ne bloquent pas le jalon principal.
 
-## Démarrage rapide
+## Démarrer dès maintenant
 
-Prérequis recommandés : JDK 21 LTS, Maven 3.9 ou supérieur, Git et un IDE Java.
+1. Télécharger ou cloner ce dépôt de ressources. Créer un dépôt **étudiant distinct**. Le cours 01 démarre sans Maven : copier le dossier [starter JavaLab](parcours/01-fondamentaux/starter/) dans ce dépôt et suivre son README.
+2. Vérifier JDK, IDE et Git avec le [guide environnement](docs/ENVIRONNEMENT.md). La référence des supports desktop est JDK 27 ; le starter Spring Boot 2027 reste JDK 25 LTS. Les contrôles Java standard du dépôt peuvent aussi tourner sur JDK 21.
+3. Construire les méthodes TODO de JavaLab. Les vérifications initiales sont volontairement rouges ; ne pas modifier les tests pour masquer un défaut.
+4. Conserver les packages et le code d'un cours au suivant. Les kits des cours 02–04 sont des **fichiers à intégrer** dans votre projet, pas des solutions ni des projets complets indépendants.
+5. Commencer chaque atelier par une prédiction, un exemple et un cas limite. Faire des commits courts et taguer les jalons validés booktrack-v1 à booktrack-v5 dans votre propre dépôt.
 
-```bash
-java --version
-mvn --version
-git --version
-```
+## Guide et preuves
 
-Compiler tous les starters sans exécuter les tests pédagogiques :
-
-```bash
-mvn -DskipTests package
-```
-
-Travailler sur une série précise :
-
-```bash
-cd exercices/serie-01-fondamentaux/starter
-mvn test
-```
-
-Les classes de tests fournies portent initialement `@Disabled`. L’énoncé indique quand retirer cette annotation. Un test qui devient rouge est une information de travail, pas un échec honteux.
-
-## Structure
-
-```text
-.
-├── docs/                   repères étudiants et enseignants
-├── exercices/              cinq séries, énoncés et starters
-├── bin/                    contrôles du dépôt
-├── .github/workflows/      validation continue
-└── pom.xml                 agrégateur Maven
-```
-
-## Méthode attendue
-
-1. Lire l’atelier entier avant d’ouvrir l’IDE.
-2. Reformuler le problème et écrire au moins trois exemples.
-3. Faire un petit commit cohérent par étape terminée.
-4. Activer les tests annoncés, puis travailler en boucle rouge–vert–refactorisation.
-5. Ne pas contourner un test en le supprimant ou en codant une valeur en dur.
-6. Documenter les choix, limites et difficultés réellement rencontrées.
-7. Être capable d’expliquer chaque ligne présentée au jury.
-
-## Documents utiles
-
-- [Installer l’environnement](docs/ENVIRONNEMENT.md)
-- [Méthode de résolution](docs/METHODE.md)
+- [Méthode de travail](docs/METHODE.md)
 - [Plan des 64 heures](docs/PARCOURS_64H.md)
-- [Correspondance avec les compétences BTS](docs/COMPETENCES_BTS.md)
-- [Guide enseignant](docs/GUIDE_ENSEIGNANT.md)
+- [Guide enseignant et différenciation](docs/GUIDE_ENSEIGNANT.md)
+- [Correspondance des 30 anciens ateliers avec la nouvelle édition](docs/CORRESPONDANCE_V1_V2.md)
+- [Compétences du BTS](docs/COMPETENCES_BTS.md)
 - [Journal de bord étudiant](docs/JOURNAL_DE_BORD.md)
-- [Recette commune du projet](docs/RECETTE_PROJET.md)
-- [Références officielles et techniques](docs/REFERENCES.md)
+- [Références](docs/REFERENCES.md)
 
-## Positionnement BTS SIO
+## Validation du dépôt de ressources
 
-Ces activités contribuent principalement au bloc **« Conception et développement d’applications »** : analyse, architecture, modélisation, composants logiciels, accès aux données, tests, documentation, intégration continue, maintenance, gestion des données et cybersécurité.
-
-Une réalisation riche ne remplace pas à elle seule les exigences officielles de l’épreuve E5 : les deux réalisations présentées doivent couvrir ensemble les compétences du bloc 2 SLAM et s’inscrire dans un environnement technologique conforme.
-
-## Tester une seule série
-
-```bash
-bash bin/test-series.sh 3
+```sh
+bash bin/validate-parcours.sh
 ```
 
-Retirer d’abord l’annotation `@Disabled` des tests indiqués par l’énoncé concerné.
+Ce contrôle vérifie la structure, les liens locaux, les XML/FXML, les durées, la compilation du starter JavaLab et les expériences autonomes. Il distingue le squelette volontairement incomplet d'une solution étudiant validée. Pour valider les kits Maven avec les signatures métier attendues, utiliser aussi bash bin/validate-kits.sh avec JDK 27 et accès aux dépendances Maven.
+
+**Attention :** la racine pom.xml et bin/test-series.sh appartiennent à l'ancienne édition CinéDesk. Ils restent disponibles pour compatibilité historique et ne construisent pas votre nouveau BookTrack. Pour BookTrack, exécuter Maven à la racine de **votre propre projet** à partir du cours 02.
+
+## Ancienne édition
+
+Les 30 ateliers CinéDesk (septembre 2026) et leurs starters restent accessibles dans [exercices/](exercices/), comme banque de transfert ou approfondissement. Ils sont repérés comme archives et ne constituent plus le parcours à suivre en premier. Leur JDK 21, leurs packages et leurs tests ne doivent pas être mélangés avec BookTrack.
+
+Le référentiel RNCP40792 guide les compétences visées ; les ateliers constituent des entraînements et des preuves possibles, pas une certification automatique ni un substitut à l'environnement technologique ou aux réalisations exigées par les textes applicables.

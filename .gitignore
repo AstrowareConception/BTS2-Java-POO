@@ -1,4 +1,6 @@
 target/
+out/
+*.class
 .idea/
 *.iml
 .classpath
@@ -7,7 +9,15 @@ target/
 .vscode/
 *.log
 *.db
+*.db-wal
+*.db-shm
+*.db-journal
 *.sqlite
 *.sqlite3
+*.sqlite-wal
+*.sqlite-shm
 .env
+.env.*
+!.env.example
 dist/
+app.properties
