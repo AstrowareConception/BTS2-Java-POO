@@ -1,5 +1,7 @@
 # Série 01 — Fondamentaux Java et algorithmique
 
+> **Archive CinéDesk (ancienne édition).** Pour le parcours 2026/2027 aligné sur les six supports interactifs, voir [le nouveau parcours](../../README.md) et [la correspondance des ateliers](../../docs/CORRESPONDANCE_V1_V2.md). Cet énoncé est conservé comme exercice de transfert ; les versions, contrats et prérequis restent ceux de l'ancienne édition.
+
 **Durée indicative : 12 heures**
 **Livrable final : catalogue CinéDesk en console**
 

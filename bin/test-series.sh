@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+echo "Archive CinéDesk (JDK 21) — pour BookTrack, voir parcours/ et README.md." >&2
+
 if [[ $# -ne 1 || ! "$1" =~ ^0?[1-5]$ ]]; then
   echo "Usage : $0 <1|2|3|4|5>" >&2
   exit 2

@@ -1,26 +1,9 @@
-# Contribuer aux exercices
+# Contribuer aux ressources
 
-## Étudiants
+Étudiants : créer votre propre dépôt pour JavaLab et BookTrack. Ne pas pousser votre solution sur le dépôt de cours. Conserver les jalons booktrack-v1 à booktrack-v5 et les commits personnels. Pour le support 06, travailler dans votre copie du dépôt de projet.
 
-1. Créer une branche courte : `prenom/serie-01-atelier-02`.
-2. Ne modifier que les fichiers nécessaires à l’atelier.
-3. Faire des commits portant une intention précise.
-4. Exécuter les tests concernés avant de demander une revue.
-5. Ne jamais pousser de secret, de base personnelle ni de correction récupérée ailleurs.
+Pour signaler une anomalie d'énoncé : préciser support/atelier, version du document, cas reproductible, attendu/obtenu, proposition de correction. Une pull request sur ce dépôt ne doit pas publier de corrigé intégral ni de données personnelles.
 
-## Proposition de correction du dépôt
+Conventions : Java UTF-8, PascalCase pour classes, camelCase pour méthodes/variables, noms cohérents en français. Préserver les contrats et les tests publics ; les TODO doivent signaler clairement une méthode à réaliser. Exécuter bash bin/validate-parcours.sh avant de proposer une modification.
 
-Une pull request doit préciser :
-
-- le problème reproduit ;
-- l’atelier concerné ;
-- la modification proposée ;
-- la commande de validation ;
-- l’absence de solution complète dévoilée par erreur.
-
-## Style
-
-- Code, commits et documentation peuvent employer le français ; rester cohérent dans un même module.
-- Noms de classes en PascalCase, méthodes et variables en camelCase, constantes en majuscules.
-- Pas de méthode vide silencieuse : utiliser un `UnsupportedOperationException` explicite dans un starter.
-- Une règle non évidente doit être testée et documentée près de son contrat.
+L'ancienne édition est conservée dans exercices/ ; ne pas mélanger ses packages et son POM avec le nouveau parcours.

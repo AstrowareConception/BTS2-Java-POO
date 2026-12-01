@@ -1,59 +1,44 @@
-# Installer et vérifier l’environnement
+# Environnement — deux cibles, plus l'archive
 
-## Outils
+| Périmètre | JDK | JavaFX | Maven / dépendances |
+|---|---|---|---|
+| Supports desktop 01 à 05 | 27 | 27.0.1 à partir du support 03 | POM des kits, SQLite JDBC 3.54.1.0, JUnit 6.1.3 |
+| Starter du projet intensif (support 06) | 25 LTS | 26 | POM parent et Docker Compose du dépôt de projet |
+| Ancienne édition CinéDesk | 21 LTS | version de son POM | agrégateur historique racine |
+| Contrôle JavaLab autonome | 21 ou supérieur | aucune | javac/java, Python 3 pour la validation du dépôt |
 
-- JDK 21 LTS ;
-- Maven 3.9 ou supérieur ;
-- Git ;
-- IntelliJ IDEA, Eclipse ou VS Code avec extensions Java ;
-- pour les séries 4 et 5 : un outil d’inspection SQLite et un client HTTP.
+Les versions 27/27.0.1/6.1.3/3.54.1.0 sont celles des supports et des kits pédagogiques révisés, pas une affirmation de compatibilité vérifiée sur tous les postes. Vérifier téléchargement et disponibilité avant la séance. Si un couple stable alternatif est retenu par le formateur, fixer toutes les versions compatibles dans le POM, tester et documenter. Ne pas mettre à jour le starter 2027 en même temps.
 
-Le projet Spring Boot du dépôt utilise une version stable compatible avec Java 21. Les postes de la salle, la CI et la machine de démonstration doivent employer la même version majeure du JDK.
+## Vérifier
 
-## Vérifications
-
-```bash
-java --version
-javac --version
-mvn --version
+```sh
+java -version
+javac -version
+mvn -version
 git --version
 ```
 
-`java` et `javac` doivent annoncer la même famille de version. Si Maven utilise un autre JDK, vérifier `JAVA_HOME` dans la configuration du poste et de l’IDE.
+Java et javac doivent correspondre à la cible. Maven annonce son propre JDK : vérifier JAVA_HOME, Project SDK, Maven Runner. IntelliJ et Scene Builder peuvent être configurés séparément. Prévoir un outil d'inspection SQLite, Docker/Compose et curl pour le support 06. Tous les fichiers sont UTF-8.
 
-## Premier build
+## Démarrer selon votre support
 
-À la racine :
+- 01 : [starter JavaLab](../parcours/01-fondamentaux/starter/README.md) ; aucun Maven nécessaire.
+- 02 : [kit Maven/JUnit](../parcours/02-poo-collections-tests/kit/README.md), à fusionner avec votre projet.
+- 03 : [kit JavaFX](../parcours/03-javafx/kit/README.md), mvn javafx:run depuis votre projet.
+- 04 : [kit JDBC](../parcours/04-jdbc-sqlite/kit/README.md) ; fichier de test temporaire.
+- 05 : [fiche jpackage](../parcours/05-livraison/PACKAGING.md), à vérifier sur l'OS cible.
+- 06 : [starter 2027](https://github.com/AstrowareConception/BTS-SIO-Java-Projet-2027/blob/main/starter-kit/README.md) (JDK 25), trois processus.
 
-```bash
-mvn -DskipTests package
-```
+## Dépannage
 
-Les dépendances sont téléchargées lors du premier lancement. Les tests pédagogiques sont désactivés initialement ; chaque énoncé indique ceux qu’il faut activer.
+| Symptôme | Vérifier |
+|---|---|
+| release version non supportée | ligne Java version de mvn -version |
+| JavaFX runtime missing | plugin, mainClass, JDK et dépendances ; ne pas lancer un JAR incomplet |
+| Location is not set | ressource classpath et nom réel du FXML |
+| No suitable driver | pilote Xerial, Maven et package |
+| SQLite no such table | fichier réellement ouvert et initialisation |
+| API ne démarre pas | DB, ports, logs, JDK du starter |
+| Tests rouges | différencier compilation/dépendance et TODO attendu ; ne pas désactiver pour masquer |
 
-## Problèmes fréquents
-
-### « release version 21 not supported »
-
-Maven utilise un JDK trop ancien. Lire la ligne « Java version » produite par `mvn --version`.
-
-### Les accents sont altérés
-
-Tous les fichiers sont en UTF-8. Vérifier l’encodage du projet, du terminal, de la base et des fichiers CSV.
-
-### JavaFX ne démarre pas
-
-Lancer la série 4 par Maven afin que les modules natifs adaptés soient résolus :
-
-```bash
-cd exercices/serie-04-javafx-jdbc/starter
-mvn javafx:run
-```
-
-### Le port de l’API est déjà utilisé
-
-Identifier le processus occupant le port ou configurer un autre port dans un profil local. Ne pas tuer un processus sans vérifier à qui il appartient.
-
-## Règle de sécurité
-
-Ne jamais committer de mot de passe, jeton, fichier `.env`, base contenant des données personnelles ou certificat privé. Les fichiers d’exemple doivent contenir uniquement de fausses valeurs.
+Ne commitez aucun secret, jeton, base utilisateur, certificat privé ni fichier .env réel. Utilisez des données fictives. Les expérimentations destructrices se font dans des copies jetables.

@@ -1,0 +1,35 @@
+name: Validation parcours Java 2026-2027
+
+on:
+  push:
+    branches: [main, refonte-parcours-java-2026-2027]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ressources:
+    name: Structure et JavaLab (JDK 21)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Vérifier les ateliers et exécuter les expériences
+        run: bash bin/validate-parcours.sh
+
+  kits:
+    name: Compiler les kits desktop (JDK 27)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "27"
+      - name: Compiler les surcouches contre les signatures attendues
+        run: bash bin/validate-kits.sh

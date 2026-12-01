@@ -1,36 +1,51 @@
-# Plan pédagogique — 64 heures
+# Plan pédagogique — 64 heures indicatives
 
-| Série | Atelier | Sujet | Durée |
+Les durées sont des repères de pratique (mise en commun courte incluse), non une obligation de tout projeter ou un volume officiel du diplôme. Les défis sont en plus. Les ateliers 01–05 utilisent BookTrack, l'atelier 06 le starter du projet intensif.
+
+| Série | Atelier | Sujet | Minutes |
 |---|---:|---|---:|
-| 01 | 1 | Diagnostic et premières exécutions | 1 h 15 |
-| 01 | 2 | Variables, conversions et billetterie | 1 h 30 |
-| 01 | 3 | Conditions, menus et validation | 1 h 45 |
-| 01 | 4 | Boucles et algorithmes célèbres | 2 h 30 |
-| 01 | 5 | Méthodes, tableaux et chaînes | 2 h 15 |
-| 01 | 6 | Récursivité et catalogue console | 2 h 45 |
-| 02 | 1 | Classes, objets et références | 1 h 45 |
-| 02 | 2 | Encapsulation et invariants | 2 h |
-| 02 | 3 | UML et relations | 2 h 15 |
-| 02 | 4 | Héritage, interfaces et polymorphisme | 2 h 30 |
-| 02 | 5 | Refactorisation d’un modèle anémique | 2 h |
-| 02 | 6 | Domaine CinéDesk | 2 h 30 |
-| 03 | 1 | List, Set et Map | 2 h |
-| 03 | 2 | Génériques, lambdas et streams | 2 h |
-| 03 | 3 | Exceptions, fichiers et dates | 2 h |
-| 03 | 4 | Maven, JUnit et TDD | 2 h 30 |
-| 03 | 5 | Débogage, refactorisation et Git | 1 h 30 |
-| 03 | 6 | Noyau applicatif industrialisé | 2 h |
-| 04 | 1 | Ergonomie et maquette JavaFX | 2 h |
-| 04 | 2 | FXML, contrôleurs et architecture | 2 h 15 |
-| 04 | 3 | Modèle relationnel et JDBC | 2 h 30 |
-| 04 | 4 | CRUD, transactions et erreurs | 2 h 30 |
-| 04 | 5 | Tests d’intégration et packaging | 1 h 45 |
-| 04 | 6 | CinéDesk Desktop | 2 h |
-| 05 | 1 | HTTP et contrat REST | 2 h |
-| 05 | 2 | API Spring Boot | 3 h |
-| 05 | 3 | Validation, erreurs et pagination | 2 h |
-| 05 | 4 | Client JavaFX asynchrone | 2 h |
-| 05 | 5 | Sécurité, tests et déploiement | 2 h 30 |
-| 05 | 6 | Changement imposé et soutenance E5 | 2 h 30 |
+| 01 | 1 | Laboratoire d'incidents | 60 |
+| 01 | 2 | Billetterie Lumière et rayon impossible | 90 |
+| 01 | 3 | Cabinet des curiosités numériques | 120 |
+| 01 | 4 | JavaLab, boîte à outils | 120 |
+| 01 | 5 | Des fiches aux objets | 150 |
+| 01 | 6 | BookTrack V1 | 180 |
+| **01** | | **12 h** | **720** |
+| 02 | 1 | Deux livres identiques | 90 |
+| 02 | 2 | Bibliothèque protégée | 120 |
+| 02 | 3 | Marché des collections | 120 |
+| 02 | 4 | Polymorphisme | 120 |
+| 02 | 5 | Menu et JUnit | 150 |
+| 02 | 6 | God Object et V2 | 180 |
+| **02** | | **13 h** | **780** |
+| 03 | 1 | Fenêtre qui répond | 75 |
+| 03 | 2 | Concours de maquettes | 75 |
+| 03 | 3 | FXML et bouton silencieux | 90 |
+| 03 | 4 | Événements et sélection | 120 |
+| 03 | 5 | Formulaires, filtres | 120 |
+| 03 | 6 | Démonstration V3 | 120 |
+| **03** | | **10 h** | **600** |
+| 04 | 1 | Livres disparus | 90 |
+| 04 | 2 | Coffre-fort pour les données | 90 |
+| 04 | 3 | Parcours d'une ligne | 120 |
+| 04 | 4 | Deux Dune et une apostrophe | 150 |
+| 04 | 5 | Transaction | 120 |
+| 04 | 6 | Deux lancements V4 | 150 |
+| **04** | | **12 h** | **720** |
+| 05 | 1 | Ça marche chez moi | 60 |
+| 05 | 2 | Usine Maven | 60 |
+| 05 | 3 | Données survivantes | 75 |
+| 05 | 4 | Assurance qualité | 90 |
+| 05 | 5 | Packaging | 120 |
+| 05 | 6 | Release V5 | 75 |
+| **05** | | **8 h** | **480** |
+| 06 | 1 | Contrat HTTP | 75 |
+| 06 | 2 | Suivre une requête | 90 |
+| 06 | 3 | JPA/DTO | 90 |
+| 06 | 4 | JavaFX asynchrone | 90 |
+| 06 | 5 | Droits et fichiers | 90 |
+| 06 | 6 | Recette et évolution | 105 |
+| **06** | | **9 h** | **540** |
+| | | **Total 64 h** | **3840** |
 
-Les durées supposent une courte mise en commun. Les défis « expert » peuvent ajouter 10 à 15 heures sans bloquer le parcours principal.
+[Retour aux exercices](../README.md)
